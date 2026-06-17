@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Product XHR task 3</title>
+		<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+		<link rel ="stylesheet" href ="./asset/css/style.css">
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+	</head>
+	<body>
+	<body style="background:#eef2ff;">
+
+    <div class="container-fluid py-5">
+
+        <div class="row">
+            <div class="col-md-6 offset-md-3">
+
+                <div class="card shadow-lg border-0">
+
+                    <div class="card-header bg-dark text-white text-center" style="background:#4f46e5;">
+                        <h2 class="mb-0">
+                            Product Form
+                        </h2>
+                    </div>
+
+                    <div class="card-body">
+
+                        <form id="productform">
+
+                            <div class="form-group">
+                                <label for="category" class="font-weight-bold">
+                                    Category *
+                                </label>
+                                <input type="text" class="form-control" id="category">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="title" class="font-weight-bold">
+                                    Title *
+                                </label>
+                                <input type="text" class="form-control" id="title">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="description" class="font-weight-bold">
+                                    Description *
+                                </label>
+                                <textarea class="form-control" rows="3" id="description"></textarea>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="price" class="font-weight-bold">
+                                    Price *
+                                </label>
+                                <input type="number" class="form-control" id="price">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="image" class="font-weight-bold">
+                                    Image URL *
+                                </label>
+                                <input type="url" class="form-control" id="image">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="rating" class="font-weight-bold">
+                                    Rating *
+                                </label>
+
+                                <select class="form-control" id="rating">
+                                    <option value="1">1 🌟</option>
+                                    <option value="2">2 🌟🌟</option>
+                                    <option value="3">3 🌟🌟🌟</option>
+                                    <option value="4">4 🌟🌟🌟🌟</option>
+                                    <option value="5">5 🌟🌟🌟🌟🌟</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="Count" class="font-weight-bold">
+                                    Count *
+                                </label>
+                                <input type="text" class="form-control" id="Count">
+                            </div>
+
+                            <button
+                                class="btn btn-success btn-block"
+                                id="Addproduct">
+                               
+                                Add Product
+                            </button>
+
+                            <button
+                                type="button"
+                                class="d-none btn btn-warning text-white btn-block"
+                                id="Updateproduct">
+                              
+                                Update Product
+                            </button>
+
+                        </form>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="row mt-5" id="productcontainer">
+        <!-- <div class="card h-100">
+						<div class="card-header bg-info text-white">
+							<div class="row d-flex justify-content-between align-items-center">
+								<div class="col-md-8">
+									<h2></h2>
+								</div>
+								<div class="col-md-3 offset-md-1">
+									<span class="badge "></span>
+								</div>
+							</div>
+						</div>
+						<div class="card-body p-0">
+							<div class="row shadow p-3 mb-5 bg-white rounded m-0">
+								<div class="col-md-10">
+									<strong></strong>
+								</div>
+							</div>
+							<div class="row justify-content-between mb-3">
+								<div class="col-md-8">
+									<img src="" alt="">
+								</div>
+								<div class="col-md-4">
+									<div class="row">
+										<div class="col-md-12 text-center ">
+											<strong></strong>
+											<strong>Price</strong>
+											<div>
+												<strong>
+												</strong>
+											</div>
+												<strong class="text-danger">Only left !!</strong>
+
+											<div class="mt-3">
+												<button class="btn-sm btn-primary">ADD TO CART</button>
+											</div>
+											
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="card-footer bg-warning d-flex justify-content-between align-items-center">
+							<button class="btn btn-sm btn-primary" >Edit</button>
+							<button class="btn btn-sm btn-danger">Remove</button>
+
+						</div>
+					</div>
+        </div> -->
+
+    </div>
+
+    <div class="spinner d-none" id="spinner">
+        <div class="spinner-border text-warning" role="status">
+            <span class="sr-only">Loading...</span>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="./asset/js/app.js"></script>
+
+</body>
+		
+</html>   
